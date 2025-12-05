@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    font-family: Arial, sans-serif;
+}
+
+.collage {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+.foto {
+    position: absolute;
+    width: 200px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    transition: transform 0.6s ease;
+    cursor: pointer;
+}
+
+/* Posiciones estilo collage */
+.f1 {
+    top: 50px;
+    left: 40px;
+    transform: rotate(-8deg);
+}
+
+.f2 {
+    top: 120px;
+    right: 50px;
+    transform: rotate(6deg);
+}
+
+.f3 {
+    bottom: 80px;
+    left: 90px;
+    transform: rotate(3deg);
+}
+
+.f4 {
+    bottom: 60px;
+    right: 100px;
+    transform: rotate(-5deg);
+}
+
+/* Efecto al pasar el mouse */
+.foto:hover {
+    transform: scale(1.1) rotate(0deg);
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    margin-top: 20px;
+}
